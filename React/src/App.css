@@ -1,0 +1,75 @@
+/* App.css - Polished Portfolio Styling */
+
+/* Body styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f4f9;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* Container centers everything */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;       /* center container horizontally */
+  text-align: center;   /* center inline text */
+  padding: 40px 0;
+}
+
+/* Main heading */
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: #222;
+  letter-spacing: 1px;
+}
+
+/* Project list grid */
+ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;           /* spacing between cards */
+  justify-content: center;
+}
+
+/* Individual project card */
+li {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 25px 20px;
+  width: 300px;
+  transition: transform 0.25s, box-shadow 0.25s;
+  text-align: left;    /* text aligned left inside card for readability */
+}
+
+/* Card hover effect */
+li:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Project title */
+li h2 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+  color: #007acc;
+}
+
+/* Description paragraph */
+li p {
+  margin: 5px 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #555;
+}
+
+/* Tech line styling */
+li p strong {
+  color: #222;
+}
