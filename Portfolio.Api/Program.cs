@@ -10,10 +10,10 @@ builder.Services.AddCors(options =>
               .AllowAnyMethod()
               .AllowAnyHeader();
     });
-
 });
 
 var app = builder.Build();
+
 app.UseCors();
 
 var projects = new List<Project>
@@ -24,7 +24,7 @@ var projects = new List<Project>
         Title = "GIS Site Suitability Analysis",
         Description = "Analyzed zoning and infrastructure constraints using ArcGIS.",
         Tech = "ArcGIS, Python, Spatial Analysis"
-    }, 
+    },
     new Project
     {
         Id = 2,
@@ -39,5 +39,3 @@ app.MapGet("/", () => "Portfolio API is running");
 app.MapGet("/api/projects", () => Results.Json(projects));
 
 app.Run();
-
-
