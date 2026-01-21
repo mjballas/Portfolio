@@ -5,7 +5,7 @@ function App() {
   const [projects, setProjects] = useState([]);
 
   useEffect(() => {
-  fetch('/api/projects')
+  fetch('http://localhost:5263/api/projects')
     .then((response) => {
       // Log the raw response text first
       return response.text();

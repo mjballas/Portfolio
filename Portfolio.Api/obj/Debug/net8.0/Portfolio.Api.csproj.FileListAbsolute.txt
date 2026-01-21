@@ -31,3 +31,4 @@ C:\Users\OWS\Portfolio\Portfolio.Api\obj\Debug\net8.0\refint\Portfolio.Api.dll
 C:\Users\OWS\Portfolio\Portfolio.Api\obj\Debug\net8.0\Portfolio.Api.pdb
 C:\Users\OWS\Portfolio\Portfolio.Api\obj\Debug\net8.0\Portfolio.Api.genruntimeconfig.cache
 C:\Users\OWS\Portfolio\Portfolio.Api\obj\Debug\net8.0\ref\Portfolio.Api.dll
+C:\Users\OWS\Portfolio\Portfolio.Api\obj\Debug\net8.0\Portfolio.Api.sourcelink.json
